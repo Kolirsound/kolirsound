@@ -3,14 +3,19 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OnePlatform — KolirGroup</title>
-<meta name="description" content="OnePlatform об'єднує проєкти KolirGroup: вебстудію KOLAB, плеєр KOLIR, лейбл KOLIR SOUND і благодійний фонд SOUL.">
+<title>OneKolir — екосистема української музики</title>
+<meta name="description" content="OneKolir об'єднує вебстудію KOLAB, плеєр KOLIR Audio Player, лейбл KOLIR SOUND, фестиваль Genesis Live і благодійний фонд SOUL.">
 <meta name="theme-color" content="#09090b">
 <link rel="canonical" href="https://kolirsound.github.io/kolirsound/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OnePlatform — KolirGroup">
-<meta property="og:description" content="Українська музика, інструменти для неї та фонд SOUL на одній платформі.">
+<meta property="og:site_name" content="OneKolir">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:title" content="OneKolir — екосистема української музики">
+<meta property="og:description" content="Вебстудія KOLAB, плеєр KOLIR, лейбл KOLIR SOUND, фестиваль Genesis Live і фонд SOUL в одній екосистемі.">
 <meta property="og:url" content="https://kolirsound.github.io/kolirsound/">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="OneKolir — екосистема української музики">
+<meta name="twitter:description" content="Вебстудія KOLAB, плеєр KOLIR, лейбл KOLIR SOUND, фестиваль Genesis Live і фонд SOUL в одній екосистемі.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%2309090b' d='M0 0h32v32H0z'/%3E%3Cpath fill='%23d6dbe4' d='M16 2l14 14-14 14L2 16z'/%3E%3Cpath fill='%23c81e32' d='M16 9l7 7-7 7-7-7z'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,7 +61,14 @@ nav a:hover{color:var(--white);text-decoration:underline;text-decoration-color:v
 h1{font-size:clamp(54px,8vw,124px);font-weight:600;line-height:1.1;letter-spacing:-.015em;background:var(--brushed);-webkit-background-clip:text;background-clip:text;color:transparent}
 .motto{font:500 clamp(23px,2.3vw,32px)/1.25 Oswald,"Arial Narrow",sans-serif;color:var(--white);margin-top:14px}
 .hero-copy .lead{font-size:18px;max-width:46ch}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
+.doors{list-style:none;padding:0;margin-top:34px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:600px}
+.doors a{display:block;height:100%;padding:14px 18px 16px;border:1px solid #6b6f7a;border-radius:3px;text-decoration:none}
+.doors b{display:block;font:500 22px/1.2 Oswald,"Arial Narrow",sans-serif;color:var(--white)}
+.doors span{display:block;margin-top:4px;font-size:15px;line-height:1.4;color:var(--muted)}
+.doors a:hover{border-color:var(--white)}
+.doors .main{background:var(--carmine);border-color:var(--carmine)}
+.doors .main span{color:var(--white)}
+.doors .main:hover{background:#a81527;border-color:#a81527}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 24px;border-radius:3px;font-weight:600;font-size:16px;line-height:1.25;text-align:center;text-decoration:none;border:1px solid transparent}
 .btn.main{background:var(--carmine);color:var(--white)}
 .btn.main:hover{background:#a81527}
@@ -69,6 +81,7 @@ h1{font-size:clamp(54px,8vw,124px);font-weight:600;line-height:1.1;letter-spacin
 .cloth::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#fff1 0%,#0000 32%,#0000 58%,#0009 100%)}
 @keyframes sew{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
 .trim{width:100%;height:44px}
+.stitch{width:176px;height:44px;margin-top:22px}
 
 /* products */
 .products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(32px,4vw,56px)}
@@ -76,7 +89,16 @@ h1{font-size:clamp(54px,8vw,124px);font-weight:600;line-height:1.1;letter-spacin
 .product .text{padding:clamp(24px,3vw,40px);display:flex;flex-direction:column;align-items:flex-start;flex:1}
 .product p{color:var(--muted);margin:14px 0 28px}
 .product .btn{margin-top:auto}
+.product .features{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:14px}
+.features li{position:relative;padding-left:26px;color:var(--muted);line-height:1.5}
+.features li::before{content:"";position:absolute;left:3px;top:8px;width:9px;height:9px;background:var(--carmine);transform:rotate(45deg)}
+.features b{display:block;color:var(--white);font-weight:600}
+.product .date{font-size:clamp(34px,4vw,54px);color:var(--white)}
+.product .date+h3{margin-top:12px;color:var(--silver)}
 .product.wide{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr)}
+.product.wide.flip{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}
+.product.wide.flip .text{justify-content:center}
+.product.wide.flip .btn{margin-top:0}
 .art{background:#1b1b21;width:100%;height:100%}
 .product:not(.wide) .art{height:auto;aspect-ratio:16/9}
 
@@ -88,21 +110,9 @@ h1{font-size:clamp(54px,8vw,124px);font-weight:600;line-height:1.1;letter-spacin
 .fig{font-size:clamp(60px,7.4vw,108px);font-weight:600;white-space:nowrap}
 .facts h3{margin-top:14px;font-size:24px}
 .facts p{margin-top:8px}
-.soul .btn{background:var(--obsidian);color:var(--white);margin-top:44px}
-.soul .btn:hover{background:#26262c}
-
-/* roadmap */
-.road{list-style:none;padding:0;margin-top:clamp(40px,5vw,72px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
-.road li{position:relative;padding:46px clamp(20px,4vw,56px) 0 0}
-.road li::before{content:"";position:absolute;top:9px;left:0;right:0;height:2px;background:var(--silver)}
-.road li:last-child::before{background:linear-gradient(90deg,var(--silver),#d6dbe400)}
-.road li::after{content:"";position:absolute;top:2px;left:3px;width:16px;height:16px;background:var(--carmine);outline:2px solid var(--silver);transform:rotate(45deg)}
-.date{font-size:clamp(34px,4.4vw,58px);color:var(--white);display:block}
-.road h3{margin-top:16px;color:var(--silver)}
-.road p{color:var(--muted);margin-top:10px}
+.legal{margin-top:44px}
 
 /* contacts */
-.contacts{border-top:1px solid var(--line)}
 .ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:20px;margin-top:clamp(32px,4vw,48px)}
 .ways a{display:block;padding:clamp(22px,3vw,36px);border:1px solid #6b6f7a;border-radius:4px;text-decoration:none}
 .ways a:hover{background:var(--silver);color:var(--obsidian);border-color:var(--silver)}
@@ -120,19 +130,16 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
   .cloth svg{width:200%;height:200%;transform:scale(.5);transform-origin:0 0}
   .hero-copy{padding:36px var(--gutter) 56px}
   .product.wide{display:flex;flex-direction:column-reverse}
+  .product.wide.flip{flex-direction:column}
   .product.wide .art{height:auto;aspect-ratio:16/9}
 }
 @media(max-width:680px){
-  .products,.facts,.road{grid-template-columns:minmax(0,1fr)}
-  .actions .btn,.product .btn{width:100%}
+  .products,.facts{grid-template-columns:minmax(0,1fr)}
+  .product .btn{width:100%}
   nav a{font-size:14px}
   .fig{font-size:84px}
-  .road li{padding:0 0 48px 44px}
-  .road li:last-child{padding-bottom:0}
-  .road li::before,.road li:last-child::before{top:12px;bottom:-12px;left:10px;right:auto;width:2px;height:auto;background:var(--silver)}
-  .road li:last-child::before{bottom:0;background:linear-gradient(var(--silver),#d6dbe400)}
-  .road li::after{top:12px}
 }
+@media(max-width:400px){.doors a{padding-inline:14px}.doors b{font-size:20px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.cloth svg{animation:none}}
 </style>
 </head>
@@ -152,11 +159,11 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
 
 <header>
   <div class="wrap">
-    <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#d6dbe4" d="M16 0l16 16-16 16L0 16z"/><path fill="#c81e32" d="M16 8l8 8-8 8-8-8z"/></svg>OnePlatform</a>
+    <a class="brand" href="#top"><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#d6dbe4" d="M16 0l16 16-16 16L0 16z"/><path fill="#c81e32" d="M16 8l8 8-8 8-8-8z"/></svg>OneKolir</a>
     <nav aria-label="Розділи" data-en-label="Sections">
-      <a href="#products" data-en="Products">Продукти</a>
+      <a href="#studio" data-en="Studio">Студія</a>
+      <a href="#music" data-en="Music">Музика</a>
       <a href="#soul" data-en="SOUL fund">Фонд SOUL</a>
-      <a href="#roadmap" data-en="Roadmap">Плани</a>
       <a href="#contacts" data-en="Contact">Контакти</a>
     </nav>
     <button id="lang" type="button" lang="en" aria-label="Switch to English">EN</button>
@@ -166,26 +173,36 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
 <main id="main">
   <section class="hero">
     <div class="hero-copy">
-      <h1>OnePlatform</h1>
+      <h1>OneKolir</h1>
       <p class="motto" data-en="The impossible is possible">Неможливе можливо</p>
-      <p class="lead" data-en="KolirGroup brings Ukrainian music, the tools to make it and a charity fund together on one platform.">KolirGroup збирає на одній платформі українську музику, інструменти для її створення та благодійний фонд.</p>
-      <div class="actions">
-        <a class="btn main" href="https://kolab-dj.vercel.app/" target="_blank" rel="noopener" data-en="Open KOLAB studio">Відкрити студію KOLAB</a>
-        <a class="btn line" href="#products" data-en="See the products">Переглянути продукти</a>
-      </div>
+      <p class="lead" data-en="Ukrainian music, the tools to make it, a live festival and a charity fund in one ecosystem.">Українська музика, інструменти для її створення, живий фестиваль і благодійний фонд в одній екосистемі.</p>
+      <ul class="doors">
+        <li><a class="main" href="https://kolab-dj.vercel.app/" target="_blank" rel="noopener"><b>KOLAB</b><span data-en="Studio in your browser">Студія у браузері</span></a></li>
+        <li><a href="#player"><b>KOLIR Audio Player</b><span data-en="Player for Android">Плеєр для Android</span></a></li>
+        <li><a href="#genesis"><b>Genesis Live</b><span data-en="24-hour festival">Фестиваль на 24 години</span></a></li>
+        <li><a href="#soul"><b>SOUL</b><span data-en="Charity fund">Благодійний фонд</span></a></li>
+      </ul>
     </div>
     <div class="cloth" aria-hidden="true"><svg><rect width="100%" height="100%" fill="url(#rushnyk)"/></svg></div>
   </section>
 
-  <section class="band" id="products">
+  <svg class="trim" aria-hidden="true"><rect width="100%" height="44" fill="url(#edge)"/></svg>
+
+  <section class="band" id="studio">
     <div class="wrap">
-      <h2 data-en="Already up and running">Уже працює</h2>
-      <p class="lead" data-en="A studio in your browser, a player on your phone and a label that makes the music.">Студія в браузері, плеєр у телефоні та лейбл, який створює музику.</p>
+      <h2 data-en="KOLAB and KOLIR Audio">KOLAB і KOLIR Audio</h2>
+      <svg class="stitch" viewBox="44 0 176 44" aria-hidden="true"><rect width="224" height="44" fill="url(#edge)"/></svg>
+      <p class="lead" data-en="Make and mix music in the browser, then listen to it on your phone.">Створюйте й зводьте музику в браузері, а слухайте її в телефоні.</p>
       <div class="products">
-        <article class="product wide">
+        <article class="product wide" id="kolab">
           <div class="text">
             <h3>KOLAB Web Audio Studio</h3>
-            <p data-en="A two-deck DJ console with a mixer, track mastering, online radio and resident accounts. Everything runs in the browser, with nothing to install.">DJ-пульт на дві деки з мікшером, мастеринг треків, онлайн-радіо та кабінети резидентів. Усе працює в браузері, без встановлення.</p>
+            <p data-en="A web studio that runs in the browser, with nothing to install.">Вебстудія, яка працює в браузері без встановлення.</p>
+            <ul class="features">
+              <li><b data-en="DJ console">Діджей-пульт</b><span data-en="Two decks with a mixer, plus track mastering and online radio.">Дві деки з мікшером, а також мастеринг треків та онлайн-радіо.</span></li>
+              <li><b data-en="Artist rooms">Кабінети артистів</b><span data-en="Personal rooms for MASTERSTSFA and dj SLAM.">Особисті кабінети MASTERSTSFA і dj SLAM.</span></li>
+              <li><b>Kids Mode</b><span data-en="A safe mode for children: an adult picks the tracks, the volume is limited, and leaving takes a parent PIN.">Безпечний режим для дітей: треки обирає дорослий, гучність обмежена, а вихід лише за батьківським PIN.</span></li>
+            </ul>
             <a class="btn steel" href="https://kolab-dj.vercel.app/" target="_blank" rel="noopener" data-en="Open the studio">Відкрити студію</a>
           </div>
           <svg class="art" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
@@ -203,7 +220,7 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
           </svg>
         </article>
 
-        <article class="product">
+        <article class="product wide flip" id="player">
           <svg class="art" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <path d="M0 252h640M0 180h640M0 108h640" stroke="#2e3038" stroke-width="2"/>
             <path d="M0 190C60 190 80 104 150 104S250 222 320 222 420 92 490 92 580 172 640 172V360H0z" fill="#c81e32"/>
@@ -216,8 +233,19 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
             <a class="btn steel" href="https://github.com/Kolirsound/kolir-audio-player/releases/latest" target="_blank" rel="noopener" data-en="Download for Android">Завантажити для Android</a>
           </div>
         </article>
+      </div>
+    </div>
+  </section>
 
-        <article class="product">
+  <svg class="trim" aria-hidden="true"><rect width="100%" height="44" fill="url(#edge)"/></svg>
+
+  <section class="band" id="music">
+    <div class="wrap">
+      <h2 data-en="KOLIR SOUND and Genesis Live">KOLIR SOUND і Genesis Live</h2>
+      <svg class="stitch" viewBox="44 0 176 44" aria-hidden="true"><rect width="224" height="44" fill="url(#edge)"/></svg>
+      <p class="lead" data-en="KOLIR SOUND is a Ukrainian ethno-electronic label. An album in winter, a festival in summer.">KOLIR SOUND — лейбл української етноелектроніки. Узимку альбом, улітку фестиваль.</p>
+      <div class="products">
+        <article class="product" id="koliada">
           <svg class="art" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
             <path d="M0 292c110-46 210-40 320-14s220 16 320-22v104H0z" fill="#d6dbe4"/><path d="M0 330c150-40 260-26 380-10s190 4 260-12v52H0z" fill="#aeb5c2"/>
             <path d="M320 170v172" stroke="#8d94a2" stroke-width="8"/>
@@ -229,9 +257,24 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
             <g fill="#d6dbe4"><circle cx="70" cy="70" r="4"/><circle cx="142" cy="164" r="3"/><circle cx="196" cy="48" r="3"/><circle cx="470" cy="60" r="4"/><circle cx="548" cy="150" r="3"/><circle cx="596" cy="52" r="3"/><circle cx="50" cy="216" r="3"/><circle cx="500" cy="220" r="3"/></g>
           </svg>
           <div class="text">
-            <h3 data-en="KOLIR SOUND and “Koliada”">KOLIR SOUND і «Коляда»</h3>
-            <p data-en="A Ukrainian ethno-electronic label. “Koliada” is a winter album: carols, Malanka and New Year blessings set to a club rhythm.">Лейбл української етноелектроніки. «Коляда» — зимовий альбом: колядки, Маланка й засівання у клубному ритмі.</p>
-            <a class="btn line" href="#roadmap" data-en="See the dates">Дивитися дати</a>
+            <time class="date" datetime="2027-01-13" data-en="13 January 2027">13 січня 2027</time>
+            <h3 data-en="Debut album “Koliada”">Дебютний альбом «Коляда»</h3>
+            <p data-en="The first KOLIR SOUND release: carols, Malanka and New Year blessings set to a club rhythm.">Перший реліз KOLIR SOUND: колядки, Маланка й засівання у клубному ритмі.</p>
+            <a class="btn line" href="#contacts" data-en="Contact the label">Написати лейблу</a>
+          </div>
+        </article>
+
+        <article class="product" id="genesis">
+          <svg class="art" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <defs><path id="hour" d="M0-146l9 20-9 36-9-36z"/></defs>
+            <path d="M0 180h140M500 180h140" stroke="#2e3038" stroke-width="2"/>
+            <g transform="translate(320 180)"><use href="#hour" transform="rotate(0)" fill="#d6dbe4"/><use href="#hour" transform="rotate(15)" fill="#c81e32"/><use href="#hour" transform="rotate(30)" fill="#d6dbe4"/><use href="#hour" transform="rotate(45)" fill="#c81e32"/><use href="#hour" transform="rotate(60)" fill="#d6dbe4"/><use href="#hour" transform="rotate(75)" fill="#c81e32"/><use href="#hour" transform="rotate(90)" fill="#d6dbe4"/><use href="#hour" transform="rotate(105)" fill="#c81e32"/><use href="#hour" transform="rotate(120)" fill="#d6dbe4"/><use href="#hour" transform="rotate(135)" fill="#c81e32"/><use href="#hour" transform="rotate(150)" fill="#d6dbe4"/><use href="#hour" transform="rotate(165)" fill="#c81e32"/><use href="#hour" transform="rotate(180)" fill="#d6dbe4"/><use href="#hour" transform="rotate(195)" fill="#c81e32"/><use href="#hour" transform="rotate(210)" fill="#d6dbe4"/><use href="#hour" transform="rotate(225)" fill="#c81e32"/><use href="#hour" transform="rotate(240)" fill="#d6dbe4"/><use href="#hour" transform="rotate(255)" fill="#c81e32"/><use href="#hour" transform="rotate(270)" fill="#d6dbe4"/><use href="#hour" transform="rotate(285)" fill="#c81e32"/><use href="#hour" transform="rotate(300)" fill="#d6dbe4"/><use href="#hour" transform="rotate(315)" fill="#c81e32"/><use href="#hour" transform="rotate(330)" fill="#d6dbe4"/><use href="#hour" transform="rotate(345)" fill="#c81e32"/><circle r="76" fill="url(#steel)"/><circle r="66" fill="#09090b"/><path d="M0-50L50 0 0 50-50 0z" fill="#c81e32"/><path d="M0-28L28 0 0 28-28 0z" fill="#d6dbe4"/><path d="M0-11L11 0 0 11-11 0z" fill="#09090b"/></g>
+          </svg>
+          <div class="text">
+            <time class="date" datetime="2027-06" data-en="June 2027">Червень 2027</time>
+            <h3 data-en="Genesis Live festival">Фестиваль Genesis Live</h3>
+            <p data-en="24 hours of non-stop live music at the summer solstice.">24 години живої музики нон-стоп на літнє сонцестояння.</p>
+            <a class="btn line" href="#contacts" data-en="Ask about the festival">Запитати про фестиваль</a>
           </div>
         </article>
       </div>
@@ -239,42 +282,35 @@ footer{padding-block:28px 36px;color:var(--muted);font-size:15px}
   </section>
 
   <svg class="trim" aria-hidden="true"><rect width="100%" height="44" fill="url(#edge)"/></svg>
-  <section class="band soul" id="soul">
-    <div class="wrap">
-      <h2 data-en="SOUL charity fund">Благодійний фонд SOUL</h2>
-      <p class="lead" data-en="Music should help people. SOUL supports young artists and veterans.">Музика має допомагати людям. SOUL підтримує молодих артистів і ветеранів.</p>
-      <div class="facts">
-        <div><div class="fig">100%</div><h3 data-en="Donations and auctions">Донати й аукціони</h3><p data-en="Everything raised through donations and auctions goes to charity.">Усе зібране з донатів та аукціонів іде на благодійність.</p></div>
-        <div><div class="fig" data-en="≤ 30%">до 30%</div><h3 data-en="Of net profit">Чистого прибутку</h3><p data-en="KolirGroup gives the fund up to 30% of its net profit.">KolirGroup передає фонду до 30% свого чистого прибутку.</p></div>
-        <div><div class="fig">ID</div><h3 data-en="For every contribution">Для кожного внеску</h3><p data-en="Contributions are recorded by ID, so each one can be traced.">Внески обліковуються за ID, тож кожен можна простежити.</p></div>
+  <section id="soul">
+    <div class="band soul">
+      <div class="wrap">
+        <h2 data-en="SOUL charity fund">Благодійний фонд SOUL</h2>
+        <p class="lead"><b>#KidsTalantHub</b> <span data-en="Music should help people. SOUL supports young artists and veterans.">Музика має допомагати людям. SOUL підтримує молодих артистів і ветеранів.</span></p>
+        <div class="facts">
+          <div><div class="fig">30%</div><h3 data-en="Of commercial net profit">Комерційного чистого прибутку</h3><p data-en="This share of OneKolir's commercial net profit goes to the fund.">Таку частку комерційного чистого прибутку OneKolir передає фонду.</p></div>
+          <div><div class="fig">100%</div><h3 data-en="Of charity auctions">Благодійних аукціонів</h3><p data-en="Everything raised at charity auctions goes to the fund.">Усе зібране на благодійних аукціонах іде до фонду.</p></div>
+          <div><div class="fig">ID</div><h3 data-en="For every contribution">Для кожного внеску</h3><p data-en="Contributions are recorded by ID, so each one can be traced.">Внески обліковуються за ID, тож кожен можна простежити.</p></div>
+        </div>
+        <p class="legal"><span data-en="Fund's registered name:">Повна назва фонду:</span> <b lang="uk">БО «БФ "SOUL"»</b></p>
       </div>
-      <a class="btn" href="#contacts" data-en="Contact us about the fund">Написати про фонд</a>
     </div>
-  </section>
-  <svg class="trim" aria-hidden="true"><rect width="100%" height="44" fill="url(#edge)"/></svg>
-
-  <section class="band" id="roadmap">
-    <div class="wrap">
-      <h2 data-en="Roadmap">Дорожня карта</h2>
-      <ol class="road">
-        <li><time class="date" datetime="2027-01-13" data-en="13 January 2027">13 січня 2027</time><h3 data-en="Malanka with “Koliada”">Маланка з «Колядою»</h3><p data-en="KOLIR SOUND marks Malanka night with its winter album.">KOLIR SOUND зустрічає Щедрий вечір зі своїм зимовим альбомом.</p></li>
-        <li><time class="date" datetime="2027-06" data-en="June 2027">Червень 2027</time><h3>Genesis Live</h3><p data-en="A live music event from KolirGroup.">Жива музична подія від KolirGroup.</p></li>
-      </ol>
-    </div>
-  </section>
-
-  <section class="band contacts" id="contacts">
-    <div class="wrap">
-      <h2 data-en="Get in touch">Напишіть нам</h2>
-      <p class="lead" data-en="About music, the platform, the fund or working together.">Про музику, платформу, фонд або співпрацю.</p>
-      <div class="ways">
-        <a href="mailto:oneplatform.ai@gmail.com"><span>Email</span><b>oneplatform.ai@gmail.com</b></a>
+    <svg class="trim" aria-hidden="true"><rect width="100%" height="44" fill="url(#edge)"/></svg>
+    <div class="band" id="contacts">
+      <div class="wrap">
+        <h2 data-en="Get in touch">Напишіть нам</h2>
+        <svg class="stitch" viewBox="44 0 176 44" aria-hidden="true"><rect width="224" height="44" fill="url(#edge)"/></svg>
+        <p class="lead" data-en="About music, the studio, the festival, the fund or working together.">Про музику, студію, фестиваль, фонд або співпрацю.</p>
+        <div class="ways">
+          <a href="mailto:Kolirsound@gmail.com"><span>Email</span><b>Kolirsound@gmail.com</b></a>
+          <a href="https://t.me/+380978497859" target="_blank" rel="noopener"><span>Telegram</span><b>+380 97 849 78 59</b></a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap">© 2026 KolirGroup · OnePlatform</div></footer>
+<footer><div class="wrap">© 2026 OneKolir · KolirGroup</div></footer>
 
 <script>
 {
